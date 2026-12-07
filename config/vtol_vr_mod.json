@@ -1,0 +1,7 @@
+{
+  "package": "vtol-vr-mod",
+  "target": "VTOL VR",
+  "version": "v2.6.0",
+  "arch": "x86_64",
+  "salt": "a0a3eb"
+}
