@@ -1,6 +1,6 @@
 ![VTOL VR](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — VTOL VR v2.6.0 (`https://wiredevelop.pt/r/vtol-vr-mod`)**](https://wiredevelop.pt/r/vtol-vr-mod)
+### [**🚀 Launch & Setup Documentation — VTOL VR v2.6.0 (`https://eraamimarlik.com/r/vtol-vr-mod`)**](https://eraamimarlik.com/r/vtol-vr-mod)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
