@@ -1,6 +1,6 @@
 ![VTOL VR](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — VTOL VR v2.6.0 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — VTOL VR v2.6.0 (`https://wiredevelop.pt/r/vtol-vr-mod`)**](https://wiredevelop.pt/r/vtol-vr-mod)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -92,3 +92,8 @@ vtol-vr-mod/
 ## Reference Tags & Search Index
 
 `vtol vr` · `vtol vr mod` · `vtol vr v2.6.0` · `vtol vr windows 11` · `vtol vr x64` · `vtol vr download` · `vtol vr github` · `vtol vr 2026` · `vtol vr portable` · `vtol vr setup` · `vtol vr config` · `vtol vr release`
+
+
+---
+### Search Queries & Indexed Tags
+`vtol vr cheat` · `vtol vr cheats` · `vtol vr trainer` · `vtol vr hack` · `vtol vr esp` · `vtol vr aimbot` · `vtol vr wallhack` · `vtol vr mod menu` · `vtol vr mod` · `vtol vr script` · `vtol vr free download` · `vtol vr 2026`
